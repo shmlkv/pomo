@@ -1,0 +1,3 @@
+[submodule "led-name-badge-ls32"]
+	path = led-name-badge-ls32
+	url = https://github.com/jnweiger/led-name-badge-ls32.git
